@@ -1,7 +1,7 @@
 # vim personnal plugin
 
-- [templateur](https://github.com/alterGNU/Dotfiles/wiki/templateur)
+- [templateur](templateur.md)
 - [titre](titre.md)
-- [42Header](https://github.com/alterGNU/Dotfiles/wiki/42header)
+- [42Header](42Header.md)
 
-[🏠 Home](https://github.com/alterGNU/Dotfiles/wiki/home)
+[🏠 Home](Home.md)
