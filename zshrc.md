@@ -1,5 +1,19 @@
 # zshrc
 
+--- 
+
+## TOC
+
+- [Functions](#Functions)
+    - [gac() Git Add Commit](#gac-git-add-commit)
+    - [gdtt() Git DiffTool](#gdtt-git-difftool)
+    - [gus() Gid Update Submodule](#gus-gid-update-submodule)
+    - [guw() Gid Update Wiki](#guw-gid-update-wiki)
+    - [update_gpw() Update Git Projects Wikis](#update_gpw-update-git-projects-wikis)
+
+
+---
+
 ## Functions
 
 ### gac() Git Add Commit
