@@ -17,6 +17,7 @@ gac "MEGA UPDATE"
 gac "GIGA UPDATE" "origin" "main"
 # will git add --all && git commit -m"GIGA UPDATE" && git push origin main
 ```
+---
 
 ### gdtt() Git DiffTool
 Take 1 or n arguments: list of files to gitdiff
@@ -28,6 +29,8 @@ gdtt
 gdtt f1.md f2.md f3.md
 # will git difftool f1.md, f2.md and f3.md without questionning.
 ```
+---
+
 
 ### gus() Gid Update Submodule
 Take 0 to 1 arguments: list of files to gitdiff
@@ -43,7 +46,9 @@ cd B2 && gus
 cd B2 && gus "UPDATE B2"
 # will gac() B2 with the comment "UPDATE" then gac() A1 with commit comment "UPDATE  B2"
 ```
-    
+---
+
+   
 ### guw() Gid Update Wiki
 Take 0 to 1 arguments:
 - arg1: path to wiki folder (by default=the actual localisation)
@@ -59,6 +64,7 @@ cd B2 && guw
 guw "~/.../A1/B2"
 # same as before
 ```
+---
 
 ### update_gpw() Update Git Projects Wikis
 - This command take no argument and can be use anywhere as long as the folder ~/GPW exist.
