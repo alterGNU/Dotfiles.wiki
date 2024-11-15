@@ -1,4 +1,5 @@
 # Welcome to the Dotfiles wiki!
 
-[vimrc](vimrc.md)
-[zshrc](zshrc.md)
+- [vim personnal plugin](vim_personnal_plugin.md)
+- [vimrc](vimrc.md)
+- [zshrc](zshrc.md)
