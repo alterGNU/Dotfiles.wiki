@@ -72,7 +72,12 @@
 ---
 
 ### update_gpw() Update Git Projects Wikis
-TODO
+- **Usage**: use anywhere, will search for GPW file and update all its submodules
+- **Args**: Take 0 argument
+- **Exemples**:
+    ```bash
+    gpw
+    ```
 
 
 [🏠 Home](Home.md)
