@@ -2,7 +2,7 @@
 
 --- 
 
-## TOC
+## Table Of Content
 
 - [Functions](#Functions)
     - [gac() Git Add Commit](#gac-git-add-commit)
@@ -44,7 +44,6 @@
     ```
 ---
 
-
 ### gus() Gid Update Submodule
 - **Usage**: use inside of a submodule to update this submodule and its parent (git project in which this project is a submodule of)
 - **Args**: Take 0 or 1 arguments: list of files to gitdiff
@@ -58,7 +57,6 @@
     ```
 ---
 
-   
 ### guw() Gid Update Wiki
 - **Usage**: use inside a git repo. as long as it's distant url is set to a git wiki repo.
 - **Args**: Take 0 to 1 argument
