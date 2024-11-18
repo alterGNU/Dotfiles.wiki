@@ -11,7 +11,6 @@
     - [guw() Gid Update Wiki](#guw-gid-update-wiki)
     - [update_gpw() Update Git Projects Wikis](#update_gpw-update-git-projects-wikis)
 
-
 ---
 
 ## Functions
