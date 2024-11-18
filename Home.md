@@ -4,4 +4,3 @@
 - [vimrc](vimrc.md)
 - [zshrc](zshrc.md)
 - [commands](commands.md)
-- [test](test.md)
