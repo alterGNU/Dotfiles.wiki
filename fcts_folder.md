@@ -2,11 +2,14 @@
 
 This folder contains the scripts or programs intended to be commands.
 
+_I add this folder to **FPATH** and use `autoload -Uz` cmd_
+
 --- 
 
 ## Table Of Content
 
 - [git_personnal_functions](#git_personnal_functions)
+    - [add a function](#ADD-a-function)
     - [gac() Git Add Commit](#gac-git-add-commit)
     - [gdtt() Git DiffTool](#gdtt-git-difftool)
     - [gus() Gid Update Submodule](#gus-gid-update-submodule)
@@ -16,6 +19,12 @@ This folder contains the scripts or programs intended to be commands.
 ---
 
 ## git_personnal_functions
+
+### ADD a function:
+- 1 | Create the file with the same name as the function : `touch ${DOTPATH}/fcts/hi`
+- 2 | Add the function definition in this file  : `echo "hi(){ echo coucou ; }" >> ${DOTPATH}/fcts/hi`
+- 3 | Add to the zshrc `autoload -Uz hi`
+- 4 | Source your vimrc, now you can use `hi` 
 
 ### gac() Git Add Commit
 - **Usage**: to use inside any git repo. in order to update all changes.
