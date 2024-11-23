@@ -1,4 +1,4 @@
 # Welcome to the Dotfiles wiki!
 
-- [zshrc](zshrc.md)
-- [fcts](fcts_folder.md)
+- [zshrc](https://github.com/alterGNU/Dotfiles/wiki/zshrc)
+- [fcts](https://github.com/alterGNU/Dotfiles/wiki/fcts_folder)

@@ -85,4 +85,4 @@ _I add this folder to **FPATH** and use `autoload -Uz` cmd_
 - **Args**: Take 0 argument
 
 
-[🏠 Home](Home.md)
+[🏠 Home](https://github.com/alterGNU/Dotfiles/wiki/home)
