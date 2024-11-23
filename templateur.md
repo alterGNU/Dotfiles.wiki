@@ -1,4 +1,0 @@
-# templateur
-
-
-[🏠 Home](Home.md)

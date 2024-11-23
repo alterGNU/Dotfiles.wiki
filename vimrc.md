@@ -1,4 +1,0 @@
-# vimrc
-
-
-[🏠 Home](Home.md)
